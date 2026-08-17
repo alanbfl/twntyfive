@@ -22,3 +22,9 @@ Toda propuesta comercial, contrato o pitch generado para clientes de twntyfive *
 
 ## 4. Tono de Marca (Premium Boutique)
 Toda la documentación interna, correos a clientes y propuestas deben mantener un tono profesional, analítico, seguro de sí mismo y enfocado en la construcción de valor a largo plazo (brand builders). Evitar lenguaje genérico de marketing masivo.
+
+## 5. Prevención de Antipatrones Operativos (Lecciones Aprendidas)
+Para evitar la repetición de desviaciones técnicas previas, el 'crew' de IA debe acatar las siguientes reglas de infraestructura:
+*   **Autonomía de Entorno Estricta:** Queda prohibido asumir que twntyfive heredará herramientas o reglas de entornos superiores (ej. el Orquestador maestro). Todo script, directiva o registro debe crearse o leerse localmente dentro de las carpetas `.agents/`, `brain/` y `tools/` de twntyfive.
+*   **Organización Arquitectónica de Assets:** El crew de IA (específicamente `L3_ART_DIRECTOR` y L2_MANAGER) tiene prohibido almacenar o aceptar archivos de diseño sueltos en el directorio raíz. Todo material visual (Logotipos, PNGs, Vectores) debe canalizarse forzosamente al directorio `05_Assets_Visuales/`.
+*   **Separación de Herramientas (Artefactos vs. Sistema):** Los agentes tienen prohibido intentar inyectar metadatos de interfaz gráfica (`ArtifactMetadata`) al manipular los archivos reales del sistema de archivos de twntyfive. La escritura debe ser pura y técnica.
